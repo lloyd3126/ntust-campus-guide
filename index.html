@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3efe6">
+  <meta name="description" content="以臺科大官方校園配置圖為參考，互動探索臺北校本部建築與校園設施。">
+  <title>臺科大校園導覽｜Campus Field Guide</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="臺科大校園導覽首頁">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="brand-copy"><strong>臺科大校園導覽</strong><small>TAIWAN TECH · TAIPEI</small></span>
+    </a>
+    <nav class="site-nav" aria-label="主要導覽">
+      <a href="#map">互動地圖</a>
+      <a href="#places">地標索引</a>
+      <a href="#sources">資料與授權</a>
+    </nav>
+    <a class="header-location" href="https://www.ntust.edu.tw/" target="_blank" rel="noreferrer">校本部 <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> FIELD GUIDE 01 <span class="eyebrow-rule"></span> TAIPEI MAIN CAMPUS</p>
+        <h1 id="hero-title">走進臺科大，<br><em>從一張地圖開始。</em></h1>
+        <p class="hero-description">沿著校園的綠地與步道，認識教學、研究、交流與日常生活交會的地方。選一棟建築，看看它在校園裡扮演的角色。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#map">探索互動地圖 <span aria-hidden="true">↘</span></a>
+          <span class="hero-address"><span class="tiny-compass" aria-hidden="true">N</span> 臺北市大安區基隆路四段 43 號</span>
+        </div>
+      </div>
+      <aside class="hero-note" aria-label="地圖資料說明">
+        <span class="note-index">MAP NOTE / 01</span>
+        <span class="note-line"></span>
+        <p>校園配置依臺科大公開平面圖整理</p>
+        <span class="note-date">校方地圖版本 2025.12</span>
+      </aside>
+      <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+      <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+    </section>
+
+    <section class="map-section" id="map" aria-labelledby="map-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow section-eyebrow">01 / CAMPUS MAP</p>
+          <h2 id="map-heading">在地圖上，找到下一站</h2>
+        </div>
+        <p class="section-intro">移到地標上查看高亮，點擊後開啟建築介紹。觸控裝置可直接點選地圖或右側索引。</p>
+      </div>
+
+      <div class="map-layout">
+        <article class="map-card" aria-label="臺科大校園互動地圖">
+          <div class="map-card-topline">
+            <div class="map-card-label"><span class="map-pin-icon" aria-hidden="true"></span><span>TAIWAN TECH / CAMPUS PLAN</span></div>
+            <span class="map-north"><span>N</span><i aria-hidden="true"></i></span>
+          </div>
+          <div class="map-scroll-hint"><span aria-hidden="true">↔</span> 手機可左右滑動地圖</div>
+          <div class="map-window">
+            <div class="map-canvas">
+              <img src="assets/campus-map.jpg?v=2" alt="臺科大校園 2D 俯視插畫，北側有宿舍與教學建築，中央分布教學與工程建築，南側鄰接基隆路四段，校園西南有田徑場與球場。">
+              <div class="map-hotspots" id="map-hotspots" aria-label="可互動校園建築"></div>
+            </div>
+          </div>
+          <div class="map-card-footer">
+            <span><b>↑ 北</b>　基隆路四段位於校園南側</span>
+            <a href="https://www.ntust.edu.tw/p/412-1000-102.php?Lang=zh-tw" target="_blank" rel="noreferrer">查看校方原始配置圖 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <aside class="guide-panel" id="places" aria-labelledby="places-heading">
+          <div class="guide-panel-heading">
+            <p class="eyebrow section-eyebrow">02 / BUILDING INDEX</p>
+            <h2 id="places-heading">校園地標索引</h2>
+            <p>本頁整理 8 處可互動建築。點選任一項，查看校方用途說明與實景照片。</p>
+          </div>
+          <label class="search-field" for="place-search">
+            <span class="search-icon" aria-hidden="true"></span>
+            <input id="place-search" type="search" placeholder="搜尋名稱或代號" autocomplete="off">
+            <span class="search-shortcut" aria-hidden="true">⌕</span>
+          </label>
+          <div class="place-list" id="place-list" aria-live="polite"></div>
+          <p class="empty-results" id="empty-results" hidden>沒有符合的地標，請試試建築代號。</p>
+          <div class="guide-panel-footnote"><span class="footnote-mark">i</span><span>建築用途依臺科大校內配置圖文字說明整理。</span></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="source-section" id="sources" aria-labelledby="source-heading">
+      <div class="source-mark" aria-hidden="true"><span>N</span><i></i></div>
+      <div class="source-copy">
+        <p class="eyebrow section-eyebrow">03 / NOTES & SOURCES</p>
+        <h2 id="source-heading">地圖是導覽起點，<br>資料回到校方確認。</h2>
+        <p>插畫底圖由 AI 生成，建築相對位置依臺科大公開配置圖校正。插畫呈現校園分區示意，並非測量圖。建築介紹、校園方向及設施位置以校方資料為準。</p>
+        <div class="source-links">
+          <a href="https://www.ntust.edu.tw/p/412-1000-102.php?Lang=zh-tw" target="_blank" rel="noreferrer"><span>校內配置圖</span><small>國立臺灣科技大學</small><b aria-hidden="true">↗</b></a>
+          <a href="https://www.ntust.edu.tw/p/404-1000-88778.php?Lang=zh-tw" target="_blank" rel="noreferrer"><span>校內配置圖文字說明</span><small>建築名稱、單位與用途</small><b aria-hidden="true">↗</b></a>
+          <a href="https://library.ntust.edu.tw/" target="_blank" rel="noreferrer"><span>臺科大圖書館</span><small>館藏與圖書館服務</small><b aria-hidden="true">↗</b></a>
+        </div>
+        <details class="photo-credits">
+          <summary>照片來源與授權</summary>
+          <ul id="photo-credit-list"></ul>
+        </details>
+      </div>
+      <div class="source-aside"><span>FIELD NOTES</span><b>NTUST</b><span>25° 00′ N<br>121° 32′ E</span></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#top">臺科大校園導覽 <span>↑</span></a>
+    <p>公開資訊整理與互動示意，非臺科大官方網站</p>
+    <span class="footer-year">TAIWAN TECH · TAIPEI</span>
+  </footer>
+
+  <dialog class="building-dialog" id="building-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description">
+    <div class="dialog-shell">
+      <button class="dialog-close" id="dialog-close" type="button" aria-label="關閉建築介紹"><span aria-hidden="true">×</span></button>
+      <figure class="dialog-photo">
+        <img id="dialog-image" src="" alt="">
+        <figcaption id="dialog-photo-credit"></figcaption>
+      </figure>
+      <div class="dialog-content">
+        <p class="eyebrow section-eyebrow" id="dialog-kicker"></p>
+        <h2 id="dialog-title"></h2>
+        <p class="dialog-intro" id="dialog-description"></p>
+        <div class="dialog-use-block">
+          <p class="dialog-label">用途與介紹</p>
+          <ul id="dialog-uses"></ul>
+        </div>
+        <div class="dialog-sources" id="dialog-sources"></div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
